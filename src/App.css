@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: hsl(221, 90%, 8%);
+  color: #fff;
+}
+.wallpaper{
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.img-Acc{
+    width: 10rem;
+    height: 6rem;
+    object-fit: contain;
+}
